@@ -8,77 +8,360 @@
     </header>
     <body>
       <group resname="Studio">
+          <trans-unit id="aliasChangeConfirm" resname="aliasChangeConfirm">
+            <source>The AI model behind {count} embedding definition(s) with existing data has changed. Reset these embeddings now so they are recomputed on the next run?</source>
+            <target>既存のデータの{count} 個の埋め込み定義で使用されているAI モデルが変更されました。次回実行時にこれらが再計算されるように、これらの埋め込みを今リセットしますか？</target>
+          </trans-unit>
+          <trans-unit id="invalidatePromptConfirm" resname="invalidatePromptConfirm">
+            <source>The definition for {vector} has changed.
+  Do you want to mark all existing vectors for recalculation?</source>
+            <target>{vector}ベクトルの定義が変更されました。
+  再計算のために全ての既存のベクトルをマークしておきますか？</target>
+          </trans-unit>
+          <trans-unit id="invalidatePromptRecalculate" resname="invalidatePromptRecalculate">
+            <source>Recalculate</source>
+            <target>再計算する</target>
+          </trans-unit>
+          <trans-unit id="invalidatePromptSkip" resname="invalidatePromptSkip">
+            <source>Skip</source>
+            <target>スキップ</target>
+          </trans-unit>
+          <trans-unit id="invalidateFailed" resname="invalidateFailed">
+            <source>⚠️ {count} entity(ies) could not be invalidated.</source>
+            <target>⚠️ {count} 個のエンティティを無効化できませんでした。</target>
+          </trans-unit>
         <trans-unit id="45" resname="dataclass">
           <source>Dataclass</source>
-          <target state="new">Dataclass</target>
+          <target>データクラス</target>
         </trans-unit>
         <trans-unit id="55" resname="vector">
           <source>Vector</source>
-          <target state="new">Vector</target>
+          <target>ベクトル</target>
         </trans-unit>
+
+        <trans-unit id="dirtyFlag" resname="dirtyFlag">
+          <source>Dirty Flag</source>
+          <target>ダーティフラグ</target>
+        </trans-unit>
+        <trans-unit id="hasDirtyFlag" resname="hasDirtyFlag">
+          <source>Yes if the table has a Boolean field named &lt;vector&gt;_dirty. This field keeps an outdated vector until it is recomputed, instead of erasing it. To enable it, add it to the structure.</source>
+          <target>フィールドが&lt;vector&gt;_dirty という名前のブール型フィールドがある場合にはYes。このフィールドは古くなくったベクトルを削除するのではなく保存しておくものです。有効化するためには、ストラクチャーにこれを追加してください。</target>
+        </trans-unit>
+        <trans-unit id="hasDirtyAssociatedField" resname="hasDirtyAssociatedField">
+          <source>Has an associated dirty field</source>
+          <target>割り当てられたダーティフィールドがある</target>
+        </trans-unit>
+        <trans-unit id="dirtyFlagIs" resname="dirtyFlagIs">
+          <source>Dirty flag: {attribute}</source>
+          <target>ダーティフラグ: {attribute}</target>
+        </trans-unit>
+        <trans-unit id="emptyStateTitle" resname="emptyStateTitle">
+          <source>Nothing to configure yet</source>
+          <target>まだ設定するものがありません</target>
+        </trans-unit>
+        <trans-unit id="emptyStateIntro" resname="emptyStateIntro">
+          <source>To get started:</source>
+          <target>開始するためには:</target>
+        </trans-unit>
+        <trans-unit id="emptyStateStep1" resname="emptyStateStep1">
+          <source>Open the Structure Editor.</source>
+          <target>ストラクチャーエディターを開きます。</target>
+        </trans-unit>
+        <trans-unit id="emptyStateStep2" resname="emptyStateStep2">
+          <source>Add a field to the table you want to search and set its class to 4D.Vector.</source>
+          <target>検索したいテーブルにフィールドを追加し、そのクラスを4D.Vectorに設定してください。</target>
+        </trans-unit>
+        <trans-unit id="emptyStateStep3" resname="emptyStateStep3">
+          <source>Come back here to define the field's phrase and model alias.</source>
+          <target>フィールドのフレーズとモデルエイリアスを定義するためにここに戻ってきます。</target>
+        </trans-unit>
+        <trans-unit id="studioIntro" resname="studioIntro">
+          <source>Embedding Studio turns each record into a vector, so your app can find records by meaning rather than by exact words.
+Pick a vector attribute, then describe a record in one sentence.</source>
+          <target>Embedding Studioは各レコードをベクトルに変換し、それによってアプリ内でレコードを単語の一致ではなく意味で検索できるようにします。
+ベクトル属性を選択し、レコードを1行で説明してください。</target>
+        </trans-unit>
+
         <trans-unit id="50" resname="explanatoryPhrase">
           <source>Descriptive Phrase</source>
-          <target state="new">Descriptive Phrase</target>
+          <target>説明するフレーズ</target>
         </trans-unit>
         <trans-unit id="52" resname="model">
           <source>Model</source>
-          <target state="new">Model</target>
-        </trans-unit>
-        <trans-unit id="48" resname="embed">
-          <source>Insert</source>
-          <target state="new">Insert</target>
-        </trans-unit>
-        <trans-unit id="57" resname="vectorStudio">
-          <source>Embedding Studio</source>
-          <target state="new">Embedding Studio</target>
+          <target>モデル</target>
         </trans-unit>
         <trans-unit id="autoInvalidateOnSave" resname="autoInvalidateOnSave">
           <source>Auto-invalidate on save</source>
-          <target state="new">Auto-invalidate on save</target>
+          <target>保存時に自動で無効化</target>
+        </trans-unit>
+        <trans-unit id="48" resname="embed">
+          <source>Insert</source>
+          <target>挿入</target>
+        </trans-unit>
+        <trans-unit id="57" resname="vectorStudio">
+          <source>Embedding Studio</source>
+          <target>Embedding Studio</target>
+        </trans-unit>
+        <trans-unit id="schedulerHoursUnit" resname="schedulerHoursUnit">
+          <source>hours</source>
+          <target>時間</target>
         </trans-unit>
       </group>
       <group resname="Models">
         <trans-unit id="29" resname="name">
           <source>Name</source>
-          <target state="new">Name</target>
+          <target>名前</target>
         </trans-unit>
         <trans-unit id="28" resname="models">
           <source>Models</source>
-          <target state="new">Models</target>
+          <target>モデル</target>
         </trans-unit>
         <trans-unit id="18" resname="apiKey">
           <source>API Key</source>
-          <target state="new">API Key</target>
+          <target>APIキー</target>
         </trans-unit>
         <trans-unit id="21" resname="baseURL">
           <source>Base URL</source>
-          <target state="new">Base URL</target>
+          <target>ベースURL</target>
         </trans-unit>
         <trans-unit id="36" resname="project">
           <source>Project</source>
-          <target state="new">Project</target>
+          <target>プロジェクト</target>
         </trans-unit>
         <trans-unit id="37" resname="selectAModel">
           <source>Select a model alias</source>
-          <target state="new">Select a model alias</target>
+          <target>モデルエイリアスを選択</target>
         </trans-unit>
         <trans-unit id="59" resname="createAModel">
           <source>Create a model alias…</source>
-          <target state="new">Create a model alias…</target>
+          <target>モデルエイリアスを作成…</target>
         </trans-unit>
       </group>
       <group resname="Common">
         <trans-unit id="2" resname="cancel">
           <source>Cancel</source>
-          <target state="new">Cancel</target>
+          <target>キャンセル</target>
         </trans-unit>
         <trans-unit id="4" resname="done">
           <source>Done</source>
-          <target state="new">Done</target>
+          <target>終了</target>
         </trans-unit>
         <trans-unit id="moreInformation" resname="moreInformation">
           <source>More information</source>
-          <target state="new">More information</target>
+          <target>詳細な情報</target>
+        </trans-unit>
+
+        <trans-unit id="schedulerWindowTitle" resname="schedulerWindowTitle">
+          <source>Outdated Embeddings Scheduler</source>
+          <target>古くなった埋め込みのスケジューラー</target>
+        </trans-unit>
+        <trans-unit id="schedulerIntro" resname="schedulerIntro">
+          <source>Automatically recompute the outdated embedding vectors defined for your dataclasses. Choose when this task runs.</source>
+          <target>データクラスに定義された、古くなった埋め込みベクトルを自動的に再計算します。このタスクが実行されるタイミングを選択してください。</target>
+        </trans-unit>
+        <trans-unit id="schedulerModeNever" resname="schedulerModeNever">
+          <source>Never</source>
+          <target>実行しない</target>
+        </trans-unit>
+        <trans-unit id="schedulerModeInterval" resname="schedulerModeInterval">
+          <source>At a regular interval</source>
+          <target>定期的に実行する</target>
+        </trans-unit>
+        <trans-unit id="schedulerModeDaily" resname="schedulerModeDaily">
+          <source>Once a day</source>
+          <target>毎日</target>
+        </trans-unit>
+        <trans-unit id="schedulerEveryHours" resname="schedulerEveryHours">
+          <source>Run every</source>
+          <target>以下のタイミング</target>
+        </trans-unit>
+        <trans-unit id="schedulerStartFromLast" resname="schedulerStartFromLast">
+          <source>after the previous run ends</source>
+          <target>前回の実行が終了したあと</target>
+        </trans-unit>
+        <trans-unit id="schedulerAtTime" resname="schedulerAtTime">
+          <source>Run at</source>
+          <target>実行する時刻</target>
+        </trans-unit>
+        <trans-unit id="schedulerNextRun" resname="schedulerNextRun">
+          <source>Next run:</source>
+          <target>次回実行時:</target>
+        </trans-unit>
+        <trans-unit id="schedulerState" resname="schedulerState">
+          <source>State:</source>
+          <target>状態:</target>
+        </trans-unit>
+        <trans-unit id="schedulerLastRun" resname="schedulerLastRun">
+          <source>Last run:</source>
+          <target>最後の実行:</target>
+        </trans-unit>
+        <trans-unit id="schedulerForceNow" resname="schedulerForceNow">
+          <source>Run now</source>
+          <target>今すぐ実行</target>
+        </trans-unit>
+        <trans-unit id="schedulerForceNowTip" resname="schedulerForceNowTip">
+          <source>Recompute the outdated embeddings now, without waiting for the next scheduled run</source>
+          <target>次回のスケジュールを待つことなく、古くなった埋め込みを今すぐ再計算します</target>
+        </trans-unit>
+        <trans-unit id="schedulerForceNowTipStopped" resname="schedulerForceNowTipStopped">
+          <source>Start the scheduler to run it now</source>
+          <target>スケジューラーを開始し、今すぐ実行する</target>
+        </trans-unit>
+        <trans-unit id="schedulerForceNowTipRunning" resname="schedulerForceNowTipRunning">
+          <source>A run is already in progress</source>
+          <target>すでに実行が進行中です</target>
+        </trans-unit>
+        <trans-unit id="schedulerCancel" resname="schedulerCancel">
+          <source>Cancel run</source>
+          <target>実行をキャンセル</target>
+        </trans-unit>
+        <trans-unit id="schedulerConfigure" resname="schedulerConfigure">
+          <source>Configure scheduler…</source>
+          <target>スケジューラーを設定…</target>
+        </trans-unit>
+        <trans-unit id="schedulerStateRunning" resname="schedulerStateRunning">
+          <source>Running</source>
+          <target>実行中</target>
+        </trans-unit>
+        <trans-unit id="operationInvalidating" resname="operationInvalidating">
+          <source>Invalidating {vectors}…</source>
+          <target>{vectors}を無効化中…</target>
+        </trans-unit>
+        <trans-unit id="schedulerStateNever" resname="schedulerStateNever">
+          <source>No schedule</source>
+          <target>スケジュールなし</target>
+        </trans-unit>
+        <trans-unit id="schedulerStateArmed" resname="schedulerStateArmed">
+          <source>Scheduled</source>
+          <target>スケジュール設定済み</target>
+        </trans-unit>
+        <trans-unit id="schedulerStateIdle" resname="schedulerStateIdle">
+          <source>Schedule idle</source>
+          <target>スケジュール停止中</target>
+        </trans-unit>
+        <trans-unit id="schedulerSave" resname="schedulerSave">
+          <source>Save</source>
+          <target>保存</target>
+        </trans-unit>
+        <trans-unit id="schedulerClose" resname="schedulerClose">
+          <source>Cancel</source>
+          <target>キャンセル</target>
+        </trans-unit>
+        <trans-unit id="schedulerStartFromFixed" resname="schedulerStartFromFixed">
+          <source>on a fixed schedule</source>
+          <target>定期スケジュール</target>
+        </trans-unit>
+        <trans-unit id="schedulerAnchorFrom" resname="schedulerAnchorFrom">
+          <source>from {date}</source>
+          <target>{date}から</target>
+        </trans-unit>
+        <trans-unit id="schedulerResetAnchor" resname="schedulerResetAnchor">
+          <source>Reset to now</source>
+          <target>現時刻にリセット</target>
+        </trans-unit>
+        <trans-unit id="schedulerSummaryPending" resname="schedulerSummaryPending">
+          <source>Not saved yet.</source>
+          <target>まだ保存されていません。</target>
+        </trans-unit>
+        <trans-unit id="schedulerSummaryNever" resname="schedulerSummaryNever">
+          <source>No automatic recalculation.</source>
+          <target>自動再計算は行われません。</target>
+        </trans-unit>
+        <trans-unit id="schedulerSummaryInterval" resname="schedulerSummaryInterval">
+          <source>Recalculates every {hours}, on a fixed schedule from {anchor}.</source>
+          <target>{hours} ごとに、{anchor} から定期的なスケジュールで再計算します</target>
+        </trans-unit>
+        <trans-unit id="schedulerSummaryIntervalLast" resname="schedulerSummaryIntervalLast">
+          <source>Recalculates {hours} after each run ends.</source>
+          <target>各実行後{hours}経過すると再計算します。</target>
+        </trans-unit>
+        <trans-unit id="schedulerSummaryDaily" resname="schedulerSummaryDaily">
+          <source>Recalculates every day at {time}.</source>
+          <target>毎日{time}に再計算します。</target>
+        </trans-unit>
+        <trans-unit id="schedulerSummaryNext" resname="schedulerSummaryNext">
+          <source>Next: {when} ({relative}).</source>
+          <target>次回: {when} ({relative}).</target>
+        </trans-unit>
+        <trans-unit id="schedulerHoursOne" resname="schedulerHoursOne">
+          <source>1 hour</source>
+          <target>1 時間</target>
+        </trans-unit>
+        <trans-unit id="schedulerHoursMany" resname="schedulerHoursMany">
+          <source>{n} hours</source>
+          <target>{n} 時間</target>
+        </trans-unit>
+        <trans-unit id="schedulerRelDue" resname="schedulerRelDue">
+          <source>due now</source>
+          <target>今すぐ</target>
+        </trans-unit>
+        <trans-unit id="schedulerRelSoon" resname="schedulerRelSoon">
+          <source>in less than a minute</source>
+          <target>1分以内</target>
+        </trans-unit>
+        <trans-unit id="schedulerRelMinutes" resname="schedulerRelMinutes">
+          <source>in {n} min</source>
+          <target>{n} 分内に</target>
+        </trans-unit>
+        <trans-unit id="schedulerRelHours" resname="schedulerRelHours">
+          <source>in {h} h {m} min</source>
+          <target>{h} 時間 {m} 分内に</target>
+        </trans-unit>
+        <trans-unit id="schedulerNotRunningWindowTitle" resname="schedulerNotRunningWindowTitle">
+          <source>Scheduler</source>
+          <target>スケジューラー</target>
+        </trans-unit>
+        <trans-unit id="schedulerNotRunningTitle" resname="schedulerNotRunningTitle">
+          <source>The scheduler is not running</source>
+          <target>スケジューラーは実行されていません</target>
+        </trans-unit>
+        <trans-unit id="schedulerNotRunningExplanation" resname="schedulerNotRunningExplanation">
+          <source>The scheduler is a background process that decides, based on your settings, when to recompute vectors. As long as it is not running, no scheduled recomputation takes place.</source>
+          <target>スケジューラーは設定に基づいて、いつベクトルを再計算するかを決定するバックグラウンドプロセスです。これが実行中ではない場合には、予定された再計算は行われません。</target>
+        </trans-unit>
+        <trans-unit id="schedulerNotRunningHowToStart" resname="schedulerNotRunningHowToStart">
+          <source>To start it every time the database opens, either:</source>
+          <target>データベースが開かれるたびに開始する。その際:</target>
+        </trans-unit>
+        <trans-unit id="schedulerNotRunningOptionA" resname="schedulerNotRunningOptionA">
+          <source>A · No code</source>
+          <target>A · コードなし</target>
+        </trans-unit>
+        <trans-unit id="schedulerNotRunningOptionAText" resname="schedulerNotRunningOptionAText">
+          <source>— in Settings &gt; Security, check:</source>
+          <target>— 設定 &gt; セキュリティ内で、次をチェック:</target>
+        </trans-unit>
+        <trans-unit id="schedulerNotRunningOptionASetting" resname="schedulerNotRunningOptionASetting">
+          <source>Execute “On Host Database Event” method of the components</source>
+          <target>コンポーネントの“On Host Database Event” メソッドを実行</target>
+        </trans-unit>
+        <trans-unit id="schedulerNotRunningOpenSettings" resname="schedulerNotRunningOpenSettings">
+          <source>Open Settings…</source>
+          <target>設定を開く…</target>
+        </trans-unit>
+        <trans-unit id="schedulerNotRunningOptionB" resname="schedulerNotRunningOptionB">
+          <source>B · By code</source>
+          <target>B · コードを使用</target>
+        </trans-unit>
+        <trans-unit id="schedulerNotRunningOptionBText" resname="schedulerNotRunningOptionBText">
+          <source>— in the “On Server Startup” database method:</source>
+          <target>— “On Server Startup” データベースメソッド内:</target>
+        </trans-unit>
+        <trans-unit id="schedulerNotRunningCopy" resname="schedulerNotRunningCopy">
+          <source>Copy</source>
+          <target>コピー</target>
+        </trans-unit>
+        <trans-unit id="schedulerNotRunningTestingNote" resname="schedulerNotRunningTestingNote">
+          <source>Just testing? “Start now” runs it until the database is next closed, without changing your settings.</source>
+          <target>ただテストしているだけですか？“今すぐ開始”はデータベースが次回閉じられるまでこれを実行し、設定は変更されません。</target>
+        </trans-unit>
+        <trans-unit id="schedulerNotRunningStartNow" resname="schedulerNotRunningStartNow">
+          <source>Start now</source>
+          <target>今すぐ開始</target>
+        </trans-unit>
+        <trans-unit id="schedulerNotRunningOk" resname="schedulerNotRunningOk">
+          <source>OK</source>
+          <target>OK</target>
         </trans-unit>
       </group>
     </body>
