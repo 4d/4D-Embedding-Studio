@@ -14,9 +14,9 @@
           </trans-unit>
           <trans-unit id="invalidatePromptConfirm" resname="invalidatePromptConfirm">
             <source>The definition for {vector} has changed.
-  Do you want to mark all existing vectors for recalculation?</source>
+Do you want to mark all existing vectors for recalculation?</source>
             <target>{vector}ベクトルの定義が変更されました。
-  再計算のために全ての既存のベクトルをマークしておきますか？</target>
+再計算のために全ての既存のベクトルをマークしておきますか？</target>
           </trans-unit>
           <trans-unit id="invalidatePromptRecalculate" resname="invalidatePromptRecalculate">
             <source>Recalculate</source>
