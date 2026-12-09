@@ -7,158 +7,183 @@
       </prop-group>
     </header>
     <body>
-      <group resname="Phrase">
-        <trans-unit id="10" resname="theAttributeDoesn'tExistsInTheDataclass">
-          <source>The attribute "{attribute}" doesn't exists in the dataclass "{dataclass}".</source>
-          <target state="new">The attribute "{attribute}" doesn't exists in the dataclass "{dataclass}".</target>
-        </trans-unit>
-        <trans-unit id="12" resname="theAttributeIsAVector">
-          <source>The "{attribute}" attribute is a vector and cannot be used in this context.</source>
-          <target state="new">The "{attribute}" attribute is a vector and cannot be used in this context.</target>
-        </trans-unit>
-        <trans-unit id="23" resname="aliasAttributeIsNotAllowed">
-          <source>Alias attributes are not allowed: "{attribute}" cannot be used.</source>
-          <target state="new">Alias attributes are not allowed: "{attribute}" cannot be used.</target>
-        </trans-unit>
-        <trans-unit id="phraseHasNoKeyField" resname="phraseHasNoKeyField">
-          <source>The phrase has no key field. At least one attribute is required so that each record generates a unique text.</source>
-          <target state="new">The phrase has no key field. At least one attribute is required so that each record generates a unique text.</target>
-        </trans-unit>
-        <trans-unit id="20" resname="theAttributeIsA1NRelation">
-          <source>The "{attribute}" attribute is a 1:N relation and cannot be used in this context.</source>
-          <target state="new">The "{attribute}" attribute is a 1:N relation and cannot be used in this context.</target>
-        </trans-unit>
-        <trans-unit id="19" resname="theAttributeIsNotARelation">
-          <source>The "{attribute}" attribute is not a N:1 relation.</source>
-          <target state="new">The "{attribute}" attribute is not a N:1 relation.</target>
-        </trans-unit>
-        <trans-unit id="21" resname="relationsAreNotAllowed">
-          <source>Relations are not allowed: "{attribute}" cannot be used.</source>
-          <target state="new">Relations are not allowed: "{attribute}" cannot be used.</target>
-        </trans-unit>
-        <trans-unit id="22" resname="calculatedAttributeIsNotAllowed">
-          <source>Calculated attributes are not allowed: "{attribute}" cannot be used.</source>
-          <target state="new">Calculated attributes are not allowed: "{attribute}" cannot be used.</target>
-        </trans-unit>
-        <trans-unit id="24" resname="theAttributeTypeIsNotSupportedInAPhrase">
-          <source>The "{attribute}" attribute is of type blob, object or picture and cannot be used in this context.</source>
-          <target state="new">The "{attribute}" attribute is of type blob, object or picture and cannot be used in this context.</target>
-        </trans-unit>
-      </group>
-      <group resname="Embeddings">
-        <trans-unit id="7" resname="missingDataclass">
-          <source>Missing dataclass "{dataclass}".</source>
-          <target state="new">Missing dataclass "{dataclass}".</target>
-        </trans-unit>
-        <trans-unit id="9" resname="missingVector">
-          <source>Missing vector "{attribute}" of dataclass "{dataclass}".</source>
-          <target state="new">Missing vector "{attribute}" of dataclass "{dataclass}".</target>
-        </trans-unit>
-        <trans-unit id="5" resname="attributeIsNotAVector">
-          <source>The attribute "{attribute}" of the dataclass "{dataclass}" is not a vector.</source>
-          <target state="new">The attribute "{attribute}" of the dataclass "{dataclass}" is not a vector.</target>
-        </trans-unit>
-      </group>
-      <group resname="Model">
-        <trans-unit id="tqepk+C7nSjsmFD87VD0gA" resname="theModelIsNotDefined">
-          <source>The model is not defined</source>
-          <target state="new">The model is not defined</target>
-        </trans-unit>
-        <trans-unit id="theModelIsNotAvailable" resname="theModelIsNotAvailable">
-          <source>The model "{model}" is not available.</source>
-          <target state="new">The model "{model}" is not available.</target>
-        </trans-unit>
-      </group>
       <group resname="Process">
         <trans-unit id="errNullEntity" resname="errNullEntity">
           <source>Null entity</source>
-          <target state="new">Null entity</target>
+          <target>Nullエンティティ</target>
         </trans-unit>
         <trans-unit id="errNullSelection" resname="errNullSelection">
           <source>Null entity selection</source>
-          <target state="new">Null entity selection</target>
+          <target>Nullエンティティセレクション</target>
         </trans-unit>
         <trans-unit id="errNullDefinition" resname="errNullDefinition">
           <source>Null definition</source>
-          <target state="new">Null definition</target>
+          <target>Null定義</target>
         </trans-unit>
         <trans-unit id="errInvalidDefinition" resname="errInvalidDefinition">
           <source>Definition is not a valid Definition instance: {definition}</source>
-          <target state="new">Definition is not a valid Definition instance: {definition}</target>
+          <target>定義が有効な定義インスタンスではありません: {definition}</target>
         </trans-unit>
         <trans-unit id="errModelSkipped" resname="errModelSkipped">
           <source>Skipped: model '{model}' encountered a critical API error</source>
-          <target state="new">Skipped: model '{model}' encountered a critical API error</target>
+          <target>スキップ: '{model}'のモデルは致命的なAPIエラーに遭遇しました</target>
         </trans-unit>
         <trans-unit id="errVectorCountMismatch" resname="errVectorCountMismatch">
           <source>Vector count mismatch: got {got} expected {expected}</source>
-          <target state="new">Vector count mismatch: got {got} expected {expected}</target>
+          <target>ベクトルカウントの不一致: 取得:{got} 想定:{expected}</target>
         </trans-unit>
       </group>
       <group resname="Definition">
         <trans-unit id="errMissingDataclassName" resname="errMissingDataclassName">
           <source>Missing dataclassName</source>
-          <target state="new">Missing dataclassName</target>
+          <target>データクラス名がありません</target>
         </trans-unit>
         <trans-unit id="errMissingVectorName" resname="errMissingVectorName">
           <source>Missing vectorName</source>
-          <target state="new">Missing vectorName</target>
+          <target>ベクトル名がありません</target>
         </trans-unit>
         <trans-unit id="errNoModelConfigured" resname="errNoModelConfigured">
           <source>No model configured for definition</source>
-          <target state="new">No model configured for definition</target>
+          <target>定義に対してモデルが設定されていません</target>
         </trans-unit>
         <trans-unit id="errModelNotDefined" resname="errModelNotDefined">
           <source>Model '{model}' is not defined</source>
-          <target state="new">Model '{model}' is not defined</target>
+          <target>'{model}'のモデルが定義されていません</target>
         </trans-unit>
         <trans-unit id="errUnknownDataclass" resname="errUnknownDataclass">
           <source>Unknown dataclass: {dataclass}</source>
-          <target state="new">Unknown dataclass: {dataclass}</target>
+          <target>未知のデータクラス: {dataclass}</target>
         </trans-unit>
         <trans-unit id="errVectorFieldNotFound" resname="errVectorFieldNotFound">
           <source>Vector field not found: {attribute}</source>
-          <target state="new">Vector field not found: {attribute}</target>
+          <target>ベクトルフィールドが見つかりません: {attribute}</target>
         </trans-unit>
         <trans-unit id="errTargetNotVector" resname="errTargetNotVector">
           <source>Target field is not a 4D.Vector: {attribute}</source>
-          <target state="new">Target field is not a 4D.Vector: {attribute}</target>
+          <target>ターゲットフィールドが4D.Vectorではありません: {attribute}</target>
         </trans-unit>
         <trans-unit id="errMissingPhrase" resname="errMissingPhrase">
           <source>Missing phrase</source>
-          <target state="new">Missing phrase</target>
+          <target>フレーズがありません</target>
         </trans-unit>
       </group>
       <group resname="Embedder">
         <trans-unit id="errApiUnreachable" resname="errApiUnreachable">
           <source>Embedding API unreachable after {retries} retries</source>
-          <target state="new">Embedding API unreachable after {retries} retries</target>
+          <target>{retries} 回試しましたが埋め込みAPIに到達できませんでした</target>
         </trans-unit>
       </group>
       <group resname="StudioEmbedder">
         <trans-unit id="errNoPhraseResolved" resname="errNoPhraseResolved">
           <source>No phrase could be resolved for the given entity/context</source>
-          <target state="new">No phrase could be resolved for the given entity/context</target>
+          <target>与えられたエンティティ/コンテキストに対してフレーズが解決できませんでした</target>
         </trans-unit>
         <trans-unit id="errNoModelSpecified" resname="errNoModelSpecified">
           <source>No model specified (and none could be resolved from settings)</source>
-          <target state="new">No model specified (and none could be resolved from settings)</target>
+          <target>モデルが指定されていません(そして設定から解決できるものもありません)</target>
         </trans-unit>
       </group>
       <group resname="EmbeddingItem">
         <trans-unit id="errMissingParameter" resname="errMissingParameter">
           <source>Missing parameter</source>
-          <target state="new">Missing parameter</target>
+          <target>引数が足りません</target>
         </trans-unit>
       </group>
+      <group resname="Phrase">
+        <trans-unit id="10" resname="theAttributeDoesn'tExistsInTheDataclass">
+          <source>The attribute "{attribute}" doesn't exists in the dataclass "{dataclass}".</source>
+          <target>"{attribute}"属性は、"{dataclass}"データクラス内に存在しません。</target>
+        </trans-unit>
+        <trans-unit id="12" resname="theAttributeIsAVector">
+          <source>The "{attribute}" attribute is a vector and cannot be used in this context.</source>
+          <target>"{attribute}"属性はベクトルでありこのコンテキストでは使用できません。</target>
+        </trans-unit>
+        <trans-unit id="19" resname="theAttributeIsNotARelation">
+          <source>The "{attribute}" attribute is not a N:1 relation.</source>
+          <target>The "{attribute}"属性はN:1リレーションではありません。</target>
+        </trans-unit>
+        <trans-unit id="20" resname="theAttributeIsA1NRelation">
+          <source>The "{attribute}" attribute is a 1:N relation and cannot be used in this context.</source>
+          <target>"{attribute}"属性は1:Nリレーションでありこのコンテキストでは使用できません。</target>
+        </trans-unit>
+        <trans-unit id="21" resname="relationsAreNotAllowed">
+          <source>Relations are not allowed: "{attribute}" cannot be used.</source>
+          <target>リレーションは許可されません: "{attribute}"は使用できません。</target>
+        </trans-unit>
+        <trans-unit id="22" resname="calculatedAttributeIsNotAllowed">
+          <source>Calculated attributes are not allowed: "{attribute}" cannot be used.</source>
+          <target>計算属性は許可されません: "{attribute}"は使用できません。</target>
+        </trans-unit>
+        <trans-unit id="23" resname="aliasAttributeIsNotAllowed">
+          <source>Alias attributes are not allowed: "{attribute}" cannot be used.</source>
+          <target>エイリアス属性は許可されません: "{attribute}"は使用できません。</target>
+        </trans-unit>
+        <trans-unit id="24" resname="theAttributeTypeIsNotSupportedInAPhrase">
+          <source>The "{attribute}" attribute is of type blob, object or picture and cannot be used in this context.</source>
+          <target>"{attribute}"属性はBlob型、オブジェクト型またはピクチャー型であり、このコンテキストでは使用できません。</target>
+        </trans-unit>
+        <trans-unit id="phraseHasNoKeyField" resname="phraseHasNoKeyField">
+          <source>The phrase has no key field. At least one attribute is required so that each record generates a unique text.</source>
+          <target>フレーズにキーフィールドがありません。少なくとも一つの属性が必要で、それによって各レコードが固有のテキストを生成できるようになります。</target>
+        </trans-unit>
+        <trans-unit id="theDirtyFieldWouldLoop" resname="theDirtyFieldWouldLoop">
+          <source>The "{attribute}" field is this vector's own dirty flag; using it in the phrase would invalidate the vector forever.</source>
+          <target>"{attribute}" フィールドはこのベクトル自身のダーティフラグです; これをフレーズ内で使用するとベクトルを恒久的に無効化することになってしまいます。</target>
+        </trans-unit>
+        <trans-unit id="theDirtyFieldIsUseless" resname="theDirtyFieldIsUseless">
+          <source>The "{attribute}" field is a vector dirty flag and adds nothing useful to the phrase.</source>
+          <target>"{attribute}" フィールドはベクトルのダーティフラグであり、フレーズに有用な情報を加えることはありません。</target>
+		  </trans-unit>
+      </group>
+      <group resname="Embeddings">
+        <trans-unit id="7" resname="missingDataclass">
+          <source>Missing dataclass "{dataclass}".</source>
+          <target>"{dataclass}"データクラスが見つかりません。</target>
+        </trans-unit>
+        <trans-unit id="9" resname="missingVector">
+          <source>Missing vector "{attribute}" of dataclass "{dataclass}".</source>
+          <target>"{dataclass}"データクラスの"{attribute}" 属性のベクトルが見つかりません。</target>
+        </trans-unit>
+        <trans-unit id="errSettingsNotSaved" resname="errSettingsNotSaved">
+          <source>Settings were not saved: the file "{file}" cannot be read. Fix or remove it, then try again.</source>
+          <target>設定は保存されませんでした: "{file}" のファイルを読み出すことができませんでした。修正するか削除して、再度試してみてください。</target>
+        </trans-unit>
+        <trans-unit id="5" resname="attributeIsNotAVector">
+          <source>The attribute "{attribute}" of the dataclass "{dataclass}" is not a vector.</source>
+          <target>"{dataclass}"データクラスの"{attribute}"属性はベクトルではありません。</target>
+        </trans-unit>
+        <trans-unit id="theVectorFieldHasNoObjectIndex" resname="theVectorFieldHasNoObjectIndex">
+          <source>Add a standard index on the vector field to speed up computing and updating vectors.</source>
+          <target>ベクトルの再計算と更新をスピードアップさせるために標準のインデックスをベクトルフィールドに追加してください。</target>
+        </trans-unit>
+        <trans-unit id="theVectorFieldHasNoVectorIndex" resname="theVectorFieldHasNoVectorIndex">
+          <source>Add a vector index on the vector field for much faster similarity searches.</source>
+          <target>より早い類似度検索のためにベクトルフィールドにベクトルインデックスを追加してください。</target>
+        </trans-unit>
+        <trans-unit id="theDirtyFieldIsNotIndexed" resname="theDirtyFieldIsNotIndexed">
+          <source>Index the dirty flag field to find vectors to recompute faster.</source>
+          <target>ベクトルの再計算を早くするためにダーティフラグフィールドをインデックスしてください。</target>
+        </trans-unit>
+      </group>
+      <group resname="Model">
+        <trans-unit id="tqepk+C7nSjsmFD87VD0gA" resname="theModelIsNotDefined">
+          <source>The model is not defined</source>
+          <target>モデルが定義されていません</target>
+        </trans-unit>
+        <trans-unit id="theModelIsNotAvailable" resname="theModelIsNotAvailable">
+          <source>The model "{model}" is not available.</source>
+          <target>"{model}"のモデルは利用不可です。</target>
+        </trans-unit>
+      </group>
+
       <group resname="AIKit">
         <trans-unit id="errAIKitMissing" resname="errAIKitMissing">
           <source>The 4D AIKit component is not loaded. Embedding Studio needs it to list and call the AI models: add the 4D AIKit dependency (github.com/4d/4D-AIKit) to the project, then restart.</source>
-          <target state="new">The 4D AIKit component is not loaded. Embedding Studio needs it to list and call the AI models: add the 4D AIKit dependency (github.com/4d/4D-AIKit) to the project, then restart.</target>
+          <target>The 4D AIKit コンポーネントがロードされていません。Embedding StudioはAIモデルを列挙して呼び出すためにはそれが必要です: 4D AIKit 依存関係(github.com/4d/4D-AIKit)をプロジェクトに追加し、再起動してください。</target>
         </trans-unit>
         <trans-unit id="errAIKitOutdated" resname="errAIKitOutdated">
           <source>The 4D AIKit component is too old: OpenAIProviders is missing. Update 4D AIKit and use 4D 21 R3 or later.</source>
-          <target state="new">The 4D AIKit component is too old: OpenAIProviders is missing. Update 4D AIKit and use 4D 21 R3 or later.</target>
+          <target>4D AIKit コンポーネントが古すぎます: OpenAIProviders が見つかりません。4D AIKit を更新し、4D 21 R3以降のバージョンを使用してください</target>
         </trans-unit>
       </group>
     </body>
