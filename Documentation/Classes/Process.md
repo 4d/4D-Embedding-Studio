@@ -105,7 +105,7 @@ Process a single entity. Cheap path — no chunking, no server-side filter.
 | Argument        | Type                                                                                      | Description                                                                 |
 |-----------------|-------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------|
 | *entity*        | 4D.Entity                                                                                 | The entity to (re)compute vectors for.                                      |
-| *definition*    | `Null`, [Definition](Definition.md), Collection, or `{vectorName: ...}` | See [resolution rules](#definition-resolution). `Null` infers from entity's dataclass. |
+| *definition*    | `Null`, [Definition](Definition.md), Collection, or `{vectorName: ...}` | See [resolution rules](#definition-resolution-entity-context). `Null` infers from entity's dataclass. |
 | Function result | [ProcessResult](ProcessResult.md)                                       | Statistics and per-error breakdown.                                         |
 
 ```4d
