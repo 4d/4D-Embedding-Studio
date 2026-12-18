@@ -6,7 +6,7 @@ on:
 # used by the 4D-AIKit checkout below; without it the ref is empty and the
 # default branch is silently used instead
 env:
-  DEPENDENCIES_BRANCH: main
+  DEPENDENCIES_BRANCH: 21R6
 
 jobs:
   create:
