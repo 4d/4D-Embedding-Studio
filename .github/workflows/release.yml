@@ -45,6 +45,7 @@ jobs:
           token: ${{ secrets.DLTK }}
           after-build: "./Components/${{ secrets.POST_BUILD_REPO }}/${{ secrets.POST_BUILD_SCRIPT }}"
           sign-certificate: "${{ secrets.SIGN_CERTIFICATE }}"
+          exclude: "bench"
         env:
           LOGIN_KEYCHAIN_PASSWORD: "${{ secrets.KEYCHAIN }}"
 
